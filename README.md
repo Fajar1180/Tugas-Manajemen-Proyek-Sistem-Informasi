@@ -157,14 +157,26 @@ return [
 
 ## 📄 Dokumentasi
 
-Dokumentasi lengkap tersedia di direktori `/docs`:
-- Hasil wawancara dan observasi
-- Software Requirements Specification (SRS)
-- Software Design Document (SDD)
-- Log pengembangan
-- Laporan pengujian
-- User Acceptance Testing (UAT)
-- Berita Acara Serah Terima (BAST)
+Dokumentasi lengkap tersedia di direktori `/docs` dan mengikuti alur pengembangan perangkat lunak:
+
+| No. | Dokumen | Isi |
+|-----|---------|-----|
+| A | [Wawancara](docs/LAMPIRAN-A-Wawancara.md) | Kebutuhan dari pengguna (staf & anggota perpustakaan) |
+| B | [Observasi](docs/LAMPIRAN-B-Observasi.md) | Temuan dari proses perpustakaan yang berjalan |
+| C | [SRS](docs/LAMPIRAN-C-SRS.md) | Software Requirements Specification |
+| D | [SDD](docs/LAMPIRAN-D-SDD.md) | Software Design Document |
+| E | [Development Log](docs/LAMPIRAN-E-Development-Log.md) | Log progres & keputusan pengembangan |
+| F | [Test Report](docs/LAMPIRAN-F-Test-Report.md) | Laporan pengujian perangkat lunak |
+| G | [UAT](docs/LAMPIRAN-G-UAT.md) | User Acceptance Testing |
+| H | [BAST](docs/LAMPIRAN-H-BAST.md) | Berita Acara Serah Terima |
+
+### Petunjuk Baca
+
+Urut A → H mengikuti alur utuh proyek (analisis → perancangan → pembangunan → pengujian → serah terima):
+
+- **Penguji / dosen** — langsung ke **SRS (C)** untuk kebutuhan dan **Test Report (F)** untuk bukti pengujian.
+- **Pengembang** — mulai dari **SDD (D)**, lanjut **Development Log (E)**.
+- **Stakeholder** — cukup **UAT (G)** dan **BAST (H)**.
 
 ## 📜 Lisensi
 
