@@ -99,6 +99,50 @@ php artisan serve
 | Admin | admin@siperpus.test | admin123 |
 | Member | member@siperpus.test | member123 |
 
+## 🚀 Cara Menjalankan (Live Demo)
+
+1. Klon repositori: `git clone https://github.com/Fajar1180/Tugas-Manajemen-Proyek-Sistem-Informasi.git`
+2. Instal dependensi: `composer install`
+3. Salin konfigurasi: `cp .env.example .env` lalu atur koneksi database (`DB_CONNECTION=mysql`, `DB_DATABASE`, `DB_USERNAME`, `DB_PASSWORD`)
+4. Buat API key: `php artisan key:generate`
+5. Jalankan migrasi & seed: `php artisan migrate --seed`
+6. Mulai server: `php artisan serve` (buka `http://127.0.0.1:8000`)
+7. Login sebagai Admin (`admin@siperpus.test`) atau Member (`member@siperpus.test`)
+
+## 📸 Tampilan Aplikasi
+
+Berikut cuplikan tampilan aplikasi SIPERPUS:
+
+### 1. Beranda / OPAC (Pencarian Katalog)
+
+![Beranda OPAC](docs/img/01-home.png)
+
+Halaman utama OPAC: pencarian buku berdasarkan judul, pengarang, atau ISBN.
+
+### 2. Katalog Buku
+
+![Katalog Buku](docs/img/02-catalog.png)
+
+Katalog buku yang dapat dicari dan difilter secara publik.
+
+### 3. Dashboard Admin
+
+![Dashboard Admin](docs/img/03-admin-dashboard.png)
+
+Dashboard admin: statistik koleksi, peminjaman, dan anggota.
+
+### 4. Manajemen Buku (Admin)
+
+![Manajemen Buku](docs/img/04-admin-books.png)
+
+Halaman kelola buku: tambah, ubah, hapus data koleksi perpustakaan.
+
+### 5. Dashboard Member
+
+![Dashboard Member](docs/img/05-member-dashboard.png)
+
+Dashboard member: status peminjaman dan akses e-resources.
+
 ## 📁 Struktur Direktori
 
 ```
